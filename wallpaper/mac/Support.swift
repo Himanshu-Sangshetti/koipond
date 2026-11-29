@@ -22,7 +22,7 @@ enum Store {
     static var apiBase: URL { URL(string: mode == .live ? "https://live.dodopayments.com" : "https://test.dodopayments.com")! }
     static var checkoutURL: URL {
         let host = mode == .live ? "checkout.dodopayments.com" : "test.checkout.dodopayments.com"
-        let back = "https://koipond-demo.vercel.app/?thanks".addingPercentEncoding(withAllowedCharacters: .alphanumerics)!
+        let back = "https://koipond.hxlfed.com/?thanks".addingPercentEncoding(withAllowedCharacters: .alphanumerics)!
         return URL(string: "https://\(host)/buy/\(productID)?quantity=1&redirect_url=\(back)")!
     }
 }

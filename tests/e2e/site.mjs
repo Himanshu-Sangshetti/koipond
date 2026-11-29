@@ -55,7 +55,7 @@ c.ok((await p.eval("document.querySelector('.wsteps').innerText")).includes("Shi
 const pay = await p.eval("document.querySelector('.wpay')?.href");
 const u = pay && new URL(pay);
 c.ok(u && u.host === "checkout.dodopayments.com" && u.pathname === `/buy/${LIVE_PRODUCT}`, "'Pay what you want' goes to the live Dodo product", pay);
-c.ok(u && u.searchParams.get("redirect_url") === "https://koipond-demo.vercel.app/?thanks", "checkout returns to the thank-you screen", u && u.searchParams.get("redirect_url"));
+c.ok(u && u.searchParams.get("redirect_url") === "https://koipond.hxlfed.com/?thanks", "checkout returns to the thank-you screen", u && u.searchParams.get("redirect_url"));
 c.ok(await p.eval("document.querySelector('.wpay').target === '_blank'"), "checkout opens in a new tab");
 await p.click("Desktop wallpaper");
 c.ok(!(await has(".wallsheet")), "'Desktop wallpaper' closes the sheet again");

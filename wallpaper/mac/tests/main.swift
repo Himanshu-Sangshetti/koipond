@@ -21,7 +21,7 @@ check(!(Store.products[.live] ?? "").isEmpty, "a live product id is set")
 check(Store.mode == .live, "the store is live by default")
 check(Store.checkoutURL.absoluteString.hasPrefix("https://checkout.dodopayments.com/buy/\(Store.products[.live]!)"), "checkout link points at the live product")
 let back = URLComponents(url: Store.checkoutURL, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "redirect_url" }?.value
-check(back == "https://koipond-demo.vercel.app/?thanks", "checkout returns to the thank-you screen")
+check(back == "https://koipond.hxlfed.com/?thanks", "checkout returns to the thank-you screen")
 check(Store.apiBase.absoluteString == "https://live.dodopayments.com", "keys are checked against the live endpoint")
 setenv("KOI_STORE", "test", 1)
 check(Store.mode == .test && Store.checkoutURL.host == "test.checkout.dodopayments.com", "KOI_STORE=test switches to the test store")

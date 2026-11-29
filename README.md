@@ -1,4 +1,4 @@
-<a href="https://koipond-demo.vercel.app">
+<a href="https://koipond.hxlfed.com">
   <img src=".github/assets/hero.webp" alt="koipond: koi swimming through clear teal water, with lily pads, a water lily and drifting sakura petals." width="100%">
 </a>
 
@@ -6,8 +6,8 @@
 
 <p align="center">
   Koi that swim on their own through real-looking water. Glide over it, tap it, feed them.<br>
-  One React component, open source. <a href="https://koipond-demo.vercel.app">Try it live</a>.<br>
-  Also a <a href="#as-your-wallpaper-mac-windows-linux">desktop wallpaper</a> for Mac, Windows and Linux: free, or <a href="https://koipond-demo.vercel.app/?get">pay what you want</a>.
+  One React component, open source. <a href="https://koipond.hxlfed.com">Try it live</a>.<br>
+  Also a <a href="#as-your-wallpaper-mac-windows-linux">desktop wallpaper</a> for Mac, Windows and Linux: free, or <a href="https://koipond.hxlfed.com/?get">pay what you want</a>.
 </p>
 
 <p align="center">
@@ -15,12 +15,12 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6fae8e?labelColor=0e2a2e" alt="MIT licence"></a>
   <a href="https://www.npmjs.com/package/@hxlfed/koipond"><img src="https://img.shields.io/npm/v/%40hxlfed%2Fkoipond?label=npm&color=e0623a&labelColor=0e2a2e" alt="Version"></a>
   <a href="#install"><img src="https://img.shields.io/badge/shadcn-registry-f2ebdf?labelColor=0e2a2e" alt="shadcn registry"></a>
-  <a href="https://koipond-demo.vercel.app"><img src="https://img.shields.io/badge/demo-koipond--demo.vercel.app-2bb3ae?labelColor=0e2a2e" alt="Live demo"></a>
+  <a href="https://koipond.hxlfed.com"><img src="https://img.shields.io/badge/demo-koipond.hxlfed.com-2bb3ae?labelColor=0e2a2e" alt="Live demo"></a>
   <a href="https://github.com/Himanshu-Sangshetti/koipond/stargazers"><img src="https://img.shields.io/github/stars/Himanshu-Sangshetti/koipond?style=flat&color=e8b04a&labelColor=0e2a2e" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
-  <a href="https://koipond-demo.vercel.app"><b>Live demo</b></a> ·
+  <a href="https://koipond.hxlfed.com"><b>Live demo</b></a> ·
   <a href="#install"><b>Install</b></a> ·
   <a href="#the-looks"><b>Looks</b></a> ·
   <a href="#as-your-wallpaper-macos"><b>Wallpaper</b></a> ·
@@ -67,7 +67,7 @@ anything else that renders React. `three` (0.160 or newer) is the only other dep
 ## Play with it
 
 <p align="center">
-  <a href="https://koipond-demo.vercel.app"><img src=".github/assets/demo.gif" alt="Tapping the water: rings spread and the koi come to look." width="720"></a>
+  <a href="https://koipond.hxlfed.com"><img src=".github/assets/demo.gif" alt="Tapping the water: rings spread and the koi come to look." width="720"></a>
 </p>
 
 | Do this | And the pond… |
@@ -96,7 +96,7 @@ irm https://raw.githubusercontent.com/Himanshu-Sangshetti/koipond/main/wallpaper
 On a Mac click the fish in the menu bar for the looks, a focus timer and settings. On Windows right-click the
 fish in the tray; on Linux right-click the pond. More in [wallpaper/](wallpaper/).
 
-It stays free for everyone. **[Pay what you want (from $3)](https://koipond-demo.vercel.app/?get)** to support it: supporters get the new wallpapers as they come out, every 2 weeks to a month.
+It stays free for everyone. **[Pay what you want (from $3)](https://koipond.hxlfed.com/?get)** to support it: supporters get the new wallpapers as they come out, every 2 weeks to a month.
 
 <p align="center"><img src=".github/assets/divider.webp" alt="" width="420"></p>
 

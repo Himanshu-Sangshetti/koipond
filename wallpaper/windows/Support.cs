@@ -26,7 +26,7 @@ static class Store
         get
         {
             var host = Mode == "live" ? "checkout.dodopayments.com" : "test.checkout.dodopayments.com";
-            return $"https://{host}/buy/{ProductID}?quantity=1&redirect_url={Uri.EscapeDataString("https://koipond-demo.vercel.app/?thanks")}";
+            return $"https://{host}/buy/{ProductID}?quantity=1&redirect_url={Uri.EscapeDataString("https://koipond.hxlfed.com/?thanks")}";
         }
     }
     public static void OpenCheckout() => Process.Start(new ProcessStartInfo(CheckoutURL) { UseShellExecute = true });

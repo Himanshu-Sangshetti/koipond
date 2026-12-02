@@ -34,7 +34,7 @@ if [ "$(uname)" = "Linux" ]; then
   echo "koipond is running. Right-click the pond for settings. Installed to $DEST"
   echo ""
   echo 'koipond is free. If you like it, pay what you want (from $3) and get the new wallpapers as they come out:'
-  echo "  https://koipond-demo.vercel.app/?get"
+  echo "  https://koipond.hxlfed.com/?get"
   exit 0
 fi
 URL="${KOI_URL:-$REL/koipond-mac.zip}"
@@ -53,4 +53,4 @@ open "$DEST/koipond.app"
 echo "koipond is running. Click the fish in the menu bar for settings. Installed to $DEST/koipond.app"
 echo ""
 echo 'koipond is free. If you like it, pay what you want (from $3) and get the new wallpapers as they come out:'
-echo "  https://koipond-demo.vercel.app/?get"
+echo "  https://koipond.hxlfed.com/?get"

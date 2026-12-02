@@ -9,7 +9,7 @@ const STYLES = [
 type StyleId = (typeof STYLES)[number]["id"];
 type Settings = { fish: number; size: number; caustics: number; waves: number; rain: number; pads: boolean; petals: boolean };
 // pay-what-you-want checkout (Dodo Payments). The app itself is free; paying is optional.
-const SITE = import.meta.env.VITE_KOI_SITE ?? "https://koipond-demo.vercel.app";
+const SITE = import.meta.env.VITE_KOI_SITE ?? "https://koipond.hxlfed.com";
 const CHECKOUT = `${import.meta.env.VITE_KOI_CHECKOUT ?? "https://checkout.dodopayments.com/buy/pdt_0NsYIva9ea1hMacA3xaaB"}?quantity=1&redirect_url=${encodeURIComponent(SITE + "/?thanks")}`;
 // the desktop app: one line to install on each system (no warnings: nothing is marked as downloaded from the web)
 const RAW = import.meta.env.VITE_KOI_RAW ?? "https://raw.githubusercontent.com/Himanshu-Sangshetti/koipond/main/wallpaper";

@@ -60,7 +60,7 @@ PRODUCT_ID = PRODUCTS[MODE]
 API = "https://live.dodopayments.com" if MODE == "live" else "https://test.dodopayments.com"
 CHECKOUT = "https://%s/buy/%s?quantity=1&redirect_url=%s" % (
     "checkout.dodopayments.com" if MODE == "live" else "test.checkout.dodopayments.com",
-    PRODUCT_ID, urllib.parse.quote("https://koipond-demo.vercel.app/?thanks", safe=""))
+    PRODUCT_ID, urllib.parse.quote("https://koipond.hxlfed.com/?thanks", safe=""))
 
 
 def load_json(p, default):
